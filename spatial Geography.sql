@@ -64,24 +64,24 @@ CREATE TABLE [dbo].[SpatialGeoLocation](
 
 
 -- geometry_point
-INSERT INTO SpatialGeoLocation (LocationName,GeoShape)  
+INSERT INTO SpatialGeoLocation (GeographyName,GeoShape)  
 VALUES ('point','point(10 20)');  
 
 
 -- geometry_lines
-INSERT INTO SpatialGeoLocation (LocationName,GeoShape)  
+INSERT INTO SpatialGeoLocation (GeographyName,GeoShape)  
 VALUES ('Lines','LINESTRING(0 0, 10 10, 20 5)');  
 
 -- geometry_shape
-INSERT INTO SpatialGeoLocation (LocationName,GeoShape)  
+INSERT INTO SpatialGeoLocation (GeographyName,GeoShape)  
 VALUES ('polygon',geometry::STPolyFromText('polygon((0 0, 3 4, 9 2, 7 -1,0 0))',0));  
 
 -- geography_point_tehran
-INSERT INTO SpatialGeoLocation (LocationName,geolocation)  
+INSERT INTO SpatialGeoLocation (GeographyName,geolocation)  
 VALUES ('geography_point_tehran',geography::STGeomFromText('point(35.700000000 51.340000000)',4326));  
 
 --geography_iran
-INSERT INTO SpatialGeoLocation (LocationName,geolocation)  
+INSERT INTO SpatialGeoLocation (GeographyName,geolocation)  
 VALUES ('geography_polygon_iran', geography::STPolyFromText('polygon((35.700 51.340,27.1865 56.2778, 36.2605 59.6168, 35.700 51.340))',4326)); 
 
 */
